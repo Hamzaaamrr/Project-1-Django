@@ -1,0 +1,16 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    {{ name }}
+{% endblock %}
+
+{% block body %}
+
+    <div class="entry">
+        {{ entries|safe }}
+    </div>
+
+    <button type="button" class="btn btn-primary">
+        <a href="{% url 'ency:edit' name %}", style="color: black;">Edit</a>
+    </button>
+{% endblock %}
